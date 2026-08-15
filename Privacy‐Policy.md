@@ -1,11 +1,11 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-pm-slice="1 1 []">Privacy Policy</h1><p><strong>Last updated:</strong> August 15, 2026</p><p>This Privacy Policy describes how <strong>Mahjong Rise</strong> (“the App”, “we”, “us”, or “our”) collects, uses, and shares information when you use our mobile game on Android (and other platforms where the App may be made available).</p><p>By installing or using the App, you agree to the collection and use of information in accordance with this Privacy Policy. If you do not agree, please do not use the App.</p><hr><h2>1. Who we are</h2><p><strong>App name:</strong> Mahjong Rise<br><strong>Package name:</strong> <code>com.mahjong.mahjong</code><br><strong>Developer / Data controller:</strong> [Oleksii Hnylytskyi]<br><strong>Contact email:</strong> [<a href="mailto:myevidentsuccess@gmail.com">myevidentsuccess@gmail.com</a>]</p><p>For privacy-related questions, requests, or complaints, please contact us at the email address above.</p><hr><p></p><h2>2. Overview</h2><p>Mahjong Rise is an offline-capable tile-matching puzzle game with optional online features:</p><ul><li><p><strong>Online leaderboard</strong> (powered by Google Firebase)</p></li><li><p><strong>Rewarded advertisements</strong> (powered by Google AdMob)</p></li></ul><p>We do <strong>not</strong> require you to create an account with an email address or password. Online features use <strong>anonymous authentication</strong> provided by Firebase.</p><p>We do <strong>not</strong> sell your personal information.</p><hr><p></p><h2>3. Information we collect</h2><p></p><h3>3.1 Information you provide</h3>
+<!--StartFragment--><h1 data-pm-slice="0 0 []">Privacy Policy</h1><p><strong>Last updated:</strong> August 15, 2026</p><p>This Privacy Policy describes how <strong>Mahjong Rise</strong> (“the App”, “we”, “us”, or “our”) collects, uses, and shares information when you use our mobile game on Android (and other platforms where the App may be made available).</p><p>By installing or using the App, you agree to the collection and use of information in accordance with this Privacy Policy. If you do not agree, please do not use the App.</p><hr><h2>1. Who we are</h2><p><strong>App name:</strong> Mahjong Rise<br><strong>Package name:</strong> <code>com.mahjong.mahjong</code><br><strong>Developer / Data controller:</strong> Oleksii Hnylytskyi<br><strong>Contact email:</strong> <a href="mailto:myevidentsuccess@gmail.com">myevidentsuccess@gmail.com</a></p><p>For privacy-related questions, requests, or complaints, please contact us at the email address above.</p><hr><h2>2. Overview</h2><p>Mahjong Rise is an offline-capable tile-matching puzzle game with optional online features:</p><ul><li><p><strong>Online leaderboard</strong> (powered by Google Firebase)</p></li><li><p><strong>Rewarded advertisements</strong> (powered by Google AdMob)</p></li></ul><p>We do <strong>not</strong> require you to create an account with an email address or password. Online features use <strong>anonymous authentication</strong> provided by Firebase.</p><p>We do <strong>not</strong> sell your personal information.</p><hr><h2>3. Information we collect</h2><h3>3.1 Information you provide</h3>
 Data | Description | Required?
 -- | -- | --
 Display name | A nickname you choose for the leaderboard (up to 20 characters) | Optional (default: generic label)
 
-<hr><p><em>This Privacy Policy applies to Mahjong Rise (</em><code>com.mahjong.mahjong</code><em>) published by [Oleksii Hnylytskyi].</em></p><!--EndFragment-->
+<hr><p><em>This Privacy Policy applies to Mahjong Rise (</em><code><em>com.mahjong.mahjong</em></code><em>) published by Oleksii Hnylytskyi.</em></p><!--EndFragment-->
 </body>
 </html>Privacy Policy
 
@@ -21,12 +21,10 @@ By installing or using the App, you agree to the collection and use of informati
 
 App name: Mahjong Rise
 Package name: com.mahjong.mahjong
-Developer / Data controller: [Oleksii Hnylytskyi]
-Contact email: [[myevidentsuccess@gmail.com](mailto:myevidentsuccess@gmail.com)]
+Developer / Data controller: Oleksii Hnylytskyi
+Contact email: [myevidentsuccess@gmail.com](mailto:myevidentsuccess@gmail.com)
 
 For privacy-related questions, requests, or complaints, please contact us at the email address above.
-
-
 
 
 
@@ -50,11 +48,7 @@ We do not sell your personal information.
 
 
 
-
-
 3. Information we collect
-
-
 
 3.1 Information you provide
 
@@ -292,8 +286,6 @@ Payment or financial information (the App is free; any purchases would be handle
 
 
 
-
-
 4. How we use your information
 
 We use collected information to:
@@ -374,8 +366,6 @@ We do not use your data for automated decision-making that produces legal or sim
 
 
 
-
-
 5. Data sharing and third parties
 
 We share data only with the following categories of recipients:
@@ -444,8 +434,6 @@ Firebase and AdMob may process data on servers located outside your country, inc
 
 
 
-
-
 6. Data retention
 
 
@@ -504,8 +492,6 @@ We may retain anonymized or aggregated data that cannot identify you for analyti
 
 
 
-
-
 7. Data security
 
 We take reasonable measures to protect your information:
@@ -525,8 +511,6 @@ Firestore security rules restrict writes so users can only update their own lead
 Leaderboard writes require authenticated (anonymous) access
 
 No method of transmission or storage is 100% secure. We cannot guarantee absolute security.
-
-
 
 
 
@@ -560,8 +544,6 @@ Withdraw consent for optional features (e.g., do not watch ads; disable online f
 
 Lodge a complaint with your local data protection authority
 
-
-
 How to exercise your rights
 
 
@@ -576,7 +558,7 @@ Local data: Uninstall the App or clear App storage in Android Settings → Apps 
 
 
 
-Online leaderboard data: Email us at [[myevidentsuccess@gmail.com](mailto:myevidentsuccess@gmail.com)] with your display name and approximate rating/scores so we can locate and delete your Firestore entry. Because accounts are anonymous, we may not be able to verify identity beyond information you provide.
+Online leaderboard data: Email us at [myevidentsuccess@gmail.com](mailto:myevidentsuccess@gmail.com) with your display name and approximate rating/scores so we can locate and delete your Firestore entry. Because accounts are anonymous, we may not be able to verify identity beyond information you provide.
 
 
 
@@ -586,17 +568,13 @@ We will respond to requests within a reasonable timeframe and as required by app
 
 
 
-
-
 9. Children’s privacy
 
 Mahjong Rise is intended for a general audience and is not directed at children under 13 (or the applicable age in your jurisdiction).
 
-We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided us with personal information, please contact us at [[myevidentsuccess@gmail.com](mailto:myevidentsuccess@gmail.com)] and we will take steps to delete such information.
+We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided us with personal information, please contact us at [myevidentsuccess@gmail.com](mailto:myevidentsuccess@gmail.com) and we will take steps to delete such information.
 
 If the App is made available to children on Google Play, we will comply with Google Play’s Families Policy and applicable laws (including COPPA where relevant), including use of age-appropriate ad formats and disclosures.
-
-
 
 
 
@@ -608,8 +586,6 @@ Google acts as a processor/sub-processor for Firebase and AdMob services. Google
 
 
 
-
-
 11. Changes to this Privacy Policy
 
 We may update this Privacy Policy from time to time. We will post the updated version on this page and change the “Last updated” date at the top.
@@ -618,16 +594,12 @@ For material changes, we may also notify you through the App or Google Play list
 
 
 
-
-
 12. Contact us
 
 If you have questions about this Privacy Policy or our data practices, please contact:
 
-[Oleksii Hnylytskyi]
-Email: [[myevidentsuccess@gmail.com](mailto:myevidentsuccess@gmail.com)]
-
-
+Oleksii Hnylytskyi
+Email: [myevidentsuccess@gmail.com](mailto:myevidentsuccess@gmail.com)
 
 
 
@@ -707,4 +679,4 @@ Primarily Google (Firebase, AdMob) under their policies.
 
 
 
-This Privacy Policy applies to Mahjong Rise (com.mahjong.mahjong) published by [Oleksii Hnylytskyi].
+This Privacy Policy applies to Mahjong Rise (com.mahjong.mahjong) published by Oleksii Hnylytskyi.
