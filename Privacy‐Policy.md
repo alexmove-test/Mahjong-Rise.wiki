@@ -12,8 +12,8 @@ By installing or using the App, you agree to the collection and use of informati
 
 **App name:** Mahjong Rise  
 **Package name:** `com.mahjong.mahjong`  
-**Developer / Data controller:** [Your Name or Company Name]  
-**Contact email:** [your-contact-email@example.com]
+**Developer / Data controller:** [Oleksii Hnylytskyi]  
+**Contact email:** [myevidentsuccess@gmail.com]
 
 For privacy-related questions, requests, or complaints, please contact us at the email address above.
 
