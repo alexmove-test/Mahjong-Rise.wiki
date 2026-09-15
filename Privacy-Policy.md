@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** August 15, 2026
+**Last updated:** September 5, 2026
 
 This Privacy Policy describes how **Mahjong Rise** (“the App”, “we”, “us”, or “our”) collects, uses, and shares information when you use our mobile game on Android (and other platforms where the App may be made available).
 
@@ -74,10 +74,22 @@ The leaderboard is **publicly readable** by anyone using the App. Other players 
 
 - Firebase Authentication (Anonymous sign-in)
 - Cloud Firestore (database)
+- Firebase Analytics (product funnel events)
 
 **Firebase project:** `mahjong-rise`
 
-### 3.4 Information collected automatically — advertising (Google AdMob)
+### 3.4 Information collected automatically — product analytics (Firebase Analytics)
+
+If you have an internet connection, the App may send anonymous gameplay events to **Firebase Analytics** so we can see where players get stuck and which levels or boosters need tuning. These events are not tied to your name or email. They may include:
+
+- Level started, won, lost, or left (including level id and layout)
+- Booster used (hint, shuffle, magnet, undo)
+- Rewarded ad offered, completed, or skipped
+- Score, remaining tiles, and booster charges at those moments
+
+This data is processed by **Google** in accordance with Google’s policies.
+
+### 3.5 Information collected automatically — advertising (Google AdMob)
 
 The App displays **rewarded advertisements** through **Google AdMob**. When you choose to watch an ad (for example, to receive an in-game boost), Google may collect information such as:
 
@@ -99,7 +111,7 @@ For more information:
 
 You can reset or limit your advertising ID in your **Android device settings** (Settings → Google → Ads → Reset advertising ID / Opt out of Ads Personalization).
 
-### 3.5 Information we do NOT collect
+### 3.6 Information we do NOT collect
 
 We do **not** intentionally collect:
 
@@ -120,6 +132,7 @@ We use collected information to:
 | Display and sync the online leaderboard | Your use of optional online features |
 | Calculate and rank player ratings | App functionality |
 | Deliver rewarded advertisements | Your consent (when you tap to watch an ad) |
+| Understand level difficulty and booster use | Legitimate interest |
 | Improve stability and fix bugs | Legitimate interest |
 | Comply with legal obligations | Legal requirement |
 
@@ -133,7 +146,7 @@ We share data only with the following categories of recipients:
 
 | Recipient | Data shared | Purpose |
 |-----------|-------------|---------|
-| **Google LLC (Firebase)** | Anonymous ID, display name, game stats | Online leaderboard, anonymous auth |
+| **Google LLC (Firebase)** | Anonymous ID, display name, game stats, anonymous gameplay events | Online leaderboard, anonymous auth, product analytics |
 | **Google LLC (AdMob)** | Ad ID, device/ad interaction data | Display rewarded ads |
 | **Google LLC (Google Play)** | Standard Play distribution data | App distribution (when published on Play Store) |
 
@@ -150,6 +163,7 @@ Firebase and AdMob may process data on servers located outside your country, inc
 | **Local game progress** | Until you uninstall the App or clear App data |
 | **Leaderboard entry (Firestore)** | Until you request deletion or we remove inactive entries as part of maintenance |
 | **Anonymous Firebase account** | Managed by Firebase; tied to your device session |
+| **Firebase Analytics events** | Retained by Google per [Google’s retention policies](https://policies.google.com/privacy) |
 | **AdMob data** | Retained by Google per [Google’s retention policies](https://policies.google.com/privacy) |
 
 We may retain anonymized or aggregated data that cannot identify you for analytics and service improvement.
