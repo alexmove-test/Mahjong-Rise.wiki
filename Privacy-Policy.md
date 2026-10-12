@@ -38,7 +38,7 @@ The App is for a **general audience** and is **not** directed at children. It is
 
 ---
 
-## 3. Information we collect
+<h2>3. Information we collect</h2>
 
 ### 3.1 Information you provide
 
@@ -50,13 +50,7 @@ You are encouraged not to use your real name or other personally identifying inf
 
 ### Optional profiles and conversations
 
-The profile editor lets you publish an avatar and one preset picture each for a short description, interests, and an in-game goal. These choices are optional and visible to other authenticated players. You can change or clear a picture and turn off new friend invitations. The profile does not accept free-form text. The stored profile also includes a language number; the editor does not ask you to choose a language and leaves that number at zero.
-
-Friend invitations store both participants' anonymous IDs and display names, the invitation status and timestamps. Accepting an invitation enables private text messages between the two participants. Messages store the sender's anonymous ID, the text and a server timestamp. Other players cannot read the conversation. The service operator can access stored records for support and moderation; messages are not end-to-end encrypted.
-
-Blocking prevents further messages and invitations in both directions. Existing conversations remain stored and readable by their participants so they can report abuse. A message report stores the reporting and reported IDs, a reference to the conversation and message, and a timestamp for moderation. Reports are not readable by players.
-
-Accepted game requests are saved as shared history visible to the participants. A crossbred seed and the plant grown from it also retain the partner's ID and display name and the parent species locally, to show their origin. Clearing App storage or uninstalling does not delete server-side profiles, relationships, messages, or shared history. **Delete account and data** in Settings does, for the anonymous account signed in on this device. Otherwise these server records remain until we remove them after an email request or during maintenance. Anonymous accounts do not provide automatic recovery after reinstalling the App.
+What a profile, a friendship, a private message, a block, and a message report contain, and who can read them, is described in Section 3.8. The service operator can access those stored records for support and moderation. Messages are not end-to-end encrypted. **Delete account and data** in Settings removes the signed-in account’s copies (Section 8). Clearing App storage or uninstalling does not. An anonymous account is not restored after you reinstall the App.
 
 ### 3.2 Information stored on your device (local)
 
@@ -127,7 +121,7 @@ If you have an internet connection, the App may send anonymous gameplay events t
 - Leaderboard opened, pet visit or adopt, reminder notification opened, streak broken
 - A leaderboard name was reported or a player was hidden (no nickname is sent with those events)
 
-Analytics is initialized with Firebase and is **not** gated by the advertising consent form. You can limit analytics by playing offline or by restricting app network access in your device settings.
+In the EEA, the UK, and other regions where Google shows the UMP form, the App does not send these events until you accept that form. **Privacy settings** applies a later change: if you withdraw consent, new analytics events stop. Outside those regions, events are sent when you are online on the basis of legitimate interest (Section 4). You can also limit analytics by playing offline or by restricting the App’s network access in your device settings.
 
 This data is processed by **Google** in accordance with Google’s policies.
 
@@ -182,7 +176,7 @@ Online neighbor features use the same **anonymous Firebase account** as the lead
 
 **Neighbor list (“players on the hills”).** This list is the public leaderboard. Anyone who can read that collection can see the fields in Section 3.3 (anonymous ID, display name, rating, stars, levels unlocked, sum of best scores, last updated time). If you spend on-device points to show profile pictures next to your name, the same public document also stores `badges` (avatar and picture indexes for description, interests, and goal) and `badgesUntil` (a timestamp, at most 31 days ahead). Those pictures stay visible on the public leaderboard until that time. Your points balance is not sent.
 
-**Profile.** Any signed-in player can read your profile document: picture indexes (`about`, `interests`, `goal`, `avatar`), whether you accept new invitations (`openToFriends`), and the language number described above. There is no free-form profile text.
+**Profile.** Any signed-in player can read your profile document: picture indexes for a short description, interests, an in-game goal, and an avatar, plus whether you accept new invitations (`openToFriends`). The editor does not ask for a language; the stored language number stays zero. There is no free-form profile text.
 
 **Friendship.** An invitation stores both anonymous IDs, both display names (the App sends at most 20 characters), status (`pending`, `accepted`, `declined`, `cancelled`, or `removed`), and created/updated timestamps. Only the two participants can read it. Ending a friendship in the neighbor card sets the status to `removed` and leaves the document and messages in place. Either participant can delete the document when they delete their account (Section 8).
 
@@ -196,7 +190,7 @@ A message report stores the reporting player’s anonymous ID, the sender’s an
 
 **Raids.** A raid request stores both players’ anonymous IDs and display names, the fixed phrase, and the attacker’s pet power. When the yard answers, it also stores the defense power, how the yard was defended (`own`, `guard`, `help`, or `auto`), and — when another player defended — that defender’s anonymous ID, display name, and pet kind. The security rules accept the pet kinds `dog` and `hamster` in this field. If the raid succeeds, the request stores at most one burned plant species and one taken plant species, an optional trait (`attack`, `defense`, or `bloom`), and whether each side has applied the result on their device. The owner has 24 hours to answer. Another raid on the same yard cannot start until 24 hours after the answer, and unsettled loot can block a new raid for 7 days. Those timers do not delete the stored request. Only the two players in the request can read it.
 
-**Call for help** (`raid_help`). The raided player may publish a call with their anonymous ID and display name, the attacker’s anonymous ID, the attack power, the audience (`friends` or `everyone`), up to 50 friend anonymous IDs (`viewers`), the raid time, and an expiry 24 hours after the raid was created. A signed-in player can read the call if they own it, are listed in `viewers`, or the audience is `everyone`. An `everyone` call is readable by any signed-in player, including the attacker; the App’s help list skips calls where you are the attacker, but the security rules do not. A helper’s offer stores their anonymous ID, display name, power, pet kind (`dog` or `hamster`), raid time, and a timestamp. The yard owner and that helper can read the offer. The attacker cannot read the offer. Deleting your account deletes calls you created and offers you sent, and it deletes offers other players placed on your call. The App does not otherwise delete calls or offers. The call does not include the courtyard layout or the plant inventory.
+**Call for help** (`raid_help`). The raided player may publish a call with their anonymous ID and display name, the attacker’s anonymous ID, the attack power, the audience (`friends` or `everyone`), up to 50 friend anonymous IDs (`viewers`), the raid time, and an expiry 24 hours after the raid was created. A signed-in player can read the call if they are not the attacker and they own it, are listed in `viewers`, or the audience is `everyone`. The attacker cannot read the call. A helper’s offer stores their anonymous ID, display name, power, pet kind (`dog` or `hamster`), raid time, and a timestamp. The yard owner and that helper can read the offer. The attacker cannot read the offer. Deleting your account deletes calls you created and offers you sent, and it deletes offers other players placed on your call. The App does not otherwise delete calls or offers. The call does not include the courtyard layout or the plant inventory.
 
 **Crossing plants.** A cross request stores both anonymous IDs and display names, the fixed phrase, and the plant species each player offers. On acceptance it stores the resulting species and whether each side has taken their seed. Only the two players can read it. The seed kept on your device also stores the partner’s anonymous ID and display name, the parent species, and the ID of your own plant used in the cross, so the warehouse can show who you grew it with. That lineage is not uploaded with a public showcase card. Showcase cards remain as described under “Optional plant showcase” above.
 
@@ -204,7 +198,7 @@ A message report stores the reporting player’s anonymous ID, the sender’s an
 
 **Stored only on your device.** The App also keeps, in local storage: players you marked as acquaintances (anonymous ID, display name, and the public leaderboard numbers you last saw); IDs of neighbor events you have seen or thanked (up to 1000); a local memory of joint actions (up to 50 entries: person ID, display name, an action code, and a time); and a cache of neighbor-list cards for offline display. The code does not set a maximum size for that cache. Other players do not receive these local copies. Clearing App data deletes them.
 
-**Who else receives this data.** These records are stored with **Google Firebase** (Cloud Firestore and anonymous Authentication), the same provider as the leaderboard. We do not sell them, and this social data is not sent to AdMob. Other players see only the fields described above. The service operator can access stored records for support and moderation, as stated under “Optional profiles and conversations.” The App itself has no separate operator console.
+**Who else receives this data.** These records are stored with **Google Firebase** (Cloud Firestore and anonymous Authentication), the same provider as the leaderboard. We do not sell them, and this social data is not sent to AdMob. Other players see only the fields described above. The service operator can access stored records for support and moderation. The App itself has no separate operator console.
 
 **How long we keep it.** The code sets no fixed number of days. Profiles, friendships, messages, neighbor requests, raid-help calls, offers, and shared history remain until you delete the account in Settings, we remove them after an email request (Section 8), or we remove them during maintenance. The 24-hour and 7-day periods above only control when a new action may replace the current request.
 
@@ -218,11 +212,13 @@ We use collected information to:
 |---------|-------------------------------|
 | Save and restore your game progress and settings | Performance of the App’s core functionality |
 | Display and sync the online leaderboard | Your use of optional online features |
+| Show your profile, friendships, private messages, and neighbor actions (defense, raids, plant crossing, calls for help) | Your use of optional online features |
 | Calculate and rank player ratings | App functionality |
 | Show the advertising consent form and deliver rewarded ads | Consent (UMP where required; you also choose whether to watch a video) |
 | Schedule optional local reminders | Consent (in-app toggle and the OS notification permission) |
 | Review reported leaderboard names | Legitimate interest / legal obligation to moderate public UGC |
-| Understand level difficulty and booster use | Legitimate interest |
+| Review message reports | Legitimate interest / legal obligation to moderate private messages |
+| Understand level difficulty and booster use | Consent in the EEA, UK, and other regions where UMP is required; legitimate interest elsewhere |
 | Improve stability and fix bugs | Legitimate interest |
 | Comply with legal obligations | Legal requirement |
 
@@ -388,7 +384,7 @@ Email: myevidentsuccess@gmail.com
 | Is my name public? | Your chosen nickname appears on the public leaderboard. Other players can report or hide it in the App. |
 | Are there ads? | Yes — optional rewarded videos via Google AdMob. In the EEA/UK a consent form appears at launch; Privacy settings reopen it when required. |
 | Are there notifications? | Optional local reminders only, if you turn them on. Nothing is pushed from our servers. |
-| Is analytics collected? | Yes — anonymous gameplay events via Firebase Analytics when you are online. |
+| Is analytics collected? | Yes, when you are online. In the EEA/UK, only after you accept the UMP form. Elsewhere, on the basis of legitimate interest. |
 | Is data sold? | No. |
 | Can I delete my data? | Yes. Settings → Delete account and data clears the device and deletes the signed-in anonymous account and its server records. Email myevidentsuccess@gmail.com if that account is no longer on the device. We respond within 30 days. |
 | Who processes my data? | Primarily Google (Firebase, AdMob, UMP) under their policies. |
